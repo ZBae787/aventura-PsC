@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>O Buraco na Cidade</title>
+</head>
+<body>
+    <main>
+        <!-- PASSO 0 -->
+        <div class="passo ativo" id="passo-0">
+            <img src="img/cafeteria.png" alt="Você sentado em uma cafeteria">
+            <p>Você está em uma cafeteria quando percebe um enorme buraco se abrindo na cidade, e ele está se expandindo rapidamente!</p>
+            <button class="btn-proximo" data-proximo="1">Correr para fora da cafeteria</button>
+            <button class="btn-proximo" data-proximo="2">Ignorar e ficar no local</button>
+        </div>
+
+        <!-- PASSO 1 -->
+        <div class="passo" id="passo-1">
+            <img src="img/rua-transito.png" alt="Caos nas ruas com trânsito e pessoas correndo">
+            <p>Você corre para a rua, mas o buraco continua crescendo! Há muito trânsito.</p>
+            <button class="btn-proximo" data-proximo="3">Procurar ajuda</button>
+            <button class="btn-proximo" data-proximo="4">Tentar fugir sozinho</button>
+        </div>
+
+        <!-- PASSO 2 -->
+        <div class="passo" id="passo-2">
+            <img src="img/buraco-engolindo.png" alt="Buraco gigante engolindo a cafeteria">
+            <p>Você decide ficar, mas o buraco engole a cafeteria e você não sobrevive.</p>
+        </div>
+
+        <!-- PASSO 3 -->
+        <div class="passo" id="passo-3">
+            <img src="img/defesa-civil.png" alt="Equipe da defesa civil organizando evacuação">
+            <p>Você encontra a Defesa Civil, que organiza a evacuação da cidade.</p>
+            <button class="btn-proximo" data-proximo="5">Seguir com o grupo de resgate</button>
+        </div>
+
+        <!-- PASSO 4 -->
+        <div class="passo" id="passo-4">
+            <img src="img/pessoas-correndo.png" alt="Pessoas correndo desesperadas nas ruas">
+            <p>Você tenta correr sozinho pelas ruas, mas o buraco é rápido e engole seu caminho.</p>
+        </div>
+
+        <!-- PASSO 5 -->
+        <div class="passo" id="passo-5">
+            <img src="img/fuga-segura.png" alt="Grupo de pessoas escapando da cidade em segurança">
+            <p>Graças ao grupo de resgate, você consegue escapar em segurança e se salva.</p>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
